@@ -1,0 +1,13 @@
+{
+  "name": "",
+  "statePosArrayList": "{blockstatemap:[{Name:\"advanced_ae:quantum_structure\",Properties:{formed:\"false\",light_level:\"0\",multiblocked:\"false\",powered:\"false\"}},{Name:\"minecraft:air\"},{Name:\"advanced_ae:quantum_accelerator\",Properties:{formed:\"false\",light_level:\"0\",multiblocked:\"false\",powered:\"false\"}},{Name:\"advanced_ae:quantum_unit\",Properties:{formed:\"false\",light_level:\"0\",multiblocked:\"false\",powered:\"false\"}},{Name:\"advanced_ae:quantum_storage_128\",Properties:{formed:\"false\",light_level:\"0\",multiblocked:\"false\",powered:\"false\"}},{Name:\"advanced_ae:quantum_core\",Properties:{formed:\"false\",light_level:\"0\",multiblocked:\"false\",powered:\"false\"}},{Name:\"advanced_ae:data_entangler\",Properties:{formed:\"false\",light_level:\"0\",multiblocked:\"false\",powered:\"false\"}},{Name:\"advanced_ae:quantum_multi_threader\",Properties:{formed:\"false\",light_level:\"0\",multiblocked:\"false\",powered:\"false\"}}],endpos:{X:6,Y:0,Z:0},startpos:{X:0,Y:-7,Z:-6},statelist:[I;0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,2,2,2,2,2,0,0,3,4,4,4,4,0,0,3,3,3,3,3,0,0,3,3,3,3,3,0,0,3,3,3,3,3,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,2,2,2,2,2,0,0,3,4,2,2,2,0,0,3,3,3,3,3,0,0,3,3,3,3,3,0,0,3,3,3,3,3,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,2,2,5,2,2,0,0,3,4,6,2,2,0,0,3,3,7,3,3,0,0,3,3,3,3,3,0,0,3,3,3,3,3,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,2,2,2,2,2,0,0,3,3,4,2,4,0,0,3,3,3,3,3,0,0,3,3,3,3,3,0,0,3,3,3,3,3,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,2,2,2,2,2,0,0,3,3,3,4,4,0,0,3,3,3,3,3,0,0,3,3,3,3,3,0,0,3,3,3,3,3,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1]}",
+  "requiredItems": {
+    "advanced_ae:Reference{ResourceKey[minecraft:item / advanced_ae:data_entangler]\u003dadvanced_ae:data_entangler}": 1,
+    "advanced_ae:Reference{ResourceKey[minecraft:item / advanced_ae:quantum_unit]\u003dadvanced_ae:quantum_unit}": 82,
+    "advanced_ae:Reference{ResourceKey[minecraft:item / advanced_ae:quantum_structure]\u003dadvanced_ae:quantum_structure}": 218,
+    "advanced_ae:Reference{ResourceKey[minecraft:item / advanced_ae:quantum_accelerator]\u003dadvanced_ae:quantum_accelerator}": 30,
+    "advanced_ae:Reference{ResourceKey[minecraft:item / advanced_ae:quantum_storage_128]\u003dadvanced_ae:quantum_storage_128}": 10,
+    "advanced_ae:Reference{ResourceKey[minecraft:item / advanced_ae:quantum_core]\u003dadvanced_ae:quantum_core}": 1,
+    "advanced_ae:Reference{ResourceKey[minecraft:item / advanced_ae:quantum_multi_threader]\u003dadvanced_ae:quantum_multi_threader}": 1
+  }
+}

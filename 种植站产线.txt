@@ -1,0 +1,13 @@
+{
+  "name": "",
+  "statePosArrayList": "{blockstatemap:[{Name:\"mekanism:chemical_dissolution_chamber\",Properties:{active:\"false\",facing:\"east\",fluid_logged:\"empty\"}},{Name:\"mekanism:basic_pressurized_tube\",Properties:{fluid_logged:\"empty\"}},{Name:\"minecraft:air\"},{Name:\"mekanism:crusher\",Properties:{active:\"false\",facing:\"east\"}},{Name:\"mekanism:rotary_condensentrator\",Properties:{active:\"false\",facing:\"east\",fluid_logged:\"empty\"}},{Name:\"mekanism:precision_sawmill\",Properties:{active:\"false\",facing:\"east\"}},{Name:\"mekanism:nutritional_liquifier\",Properties:{active:\"false\",facing:\"east\",fluid_logged:\"empty\"}},{Name:\"minecraft:oak_planks\"}],endpos:{X:0,Y:1,Z:2},startpos:{X:-1,Y:0,Z:0},statelist:[I;0,1,2,2,3,4,2,2,5,6,7,2]}",
+  "requiredItems": {
+    "mekanism:Reference{ResourceKey[minecraft:item / mekanism:basic_pressurized_tube]\u003dmekanism:basic_pressurized_tube}": 1,
+    "mekanism:Reference{ResourceKey[minecraft:item / mekanism:crusher]\u003dmekanism:crusher}": 1,
+    "mekanism:Reference{ResourceKey[minecraft:item / mekanism:rotary_condensentrator]\u003dmekanism:rotary_condensentrator}": 1,
+    "mekanism:Reference{ResourceKey[minecraft:item / mekanism:chemical_dissolution_chamber]\u003dmekanism:chemical_dissolution_chamber}": 1,
+    "minecraft:Reference{ResourceKey[minecraft:item / minecraft:oak_planks]\u003dminecraft:oak_planks}": 1,
+    "mekanism:Reference{ResourceKey[minecraft:item / mekanism:nutritional_liquifier]\u003dmekanism:nutritional_liquifier}": 1,
+    "mekanism:Reference{ResourceKey[minecraft:item / mekanism:precision_sawmill]\u003dmekanism:precision_sawmill}": 1
+  }
+}

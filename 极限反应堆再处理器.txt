@@ -1,0 +1,14 @@
+{
+  "name": "",
+  "statePosArrayList": "{blockstatemap:[{Name:\"bigreactors:reprocessorcasing\"},{Name:\"bigreactors:reprocessorcontroller\"},{Name:\"bigreactors:reprocessoroutputport\"},{Name:\"bigreactors:reprocessorglass\",Properties:{facings:\"none\"}},{Name:\"minecraft:air\"},{Name:\"bigreactors:reprocessorcollector\"},{Name:\"bigreactors:reprocessorfluidinjector\"},{Name:\"bigreactors:reprocessorpowerport\"},{Name:\"bigreactors:reprocessorwasteinjector\"}],endpos:{X:2,Y:7,Z:2},startpos:{X:0,Y:0,Z:0},statelist:[I;0,0,0,0,1,0,0,2,0,0,3,0,0,3,0,0,3,0,4,0,0,4,4,4,0,5,0,6,4,7,3,4,3,3,4,3,3,4,3,3,4,3,0,8,0,4,4,4,0,0,0,0,3,0,0,3,0,0,3,0,0,3,0,0,3,0,0,0,0,4,4,0]}",
+  "requiredItems": {
+    "bigreactors:Reference{ResourceKey[minecraft:item / bigreactors:reprocessorpowerport]\u003dbigreactors:reprocessorpowerport}": 1,
+    "bigreactors:Reference{ResourceKey[minecraft:item / bigreactors:reprocessorcontroller]\u003dbigreactors:reprocessorcontroller}": 1,
+    "bigreactors:Reference{ResourceKey[minecraft:item / bigreactors:reprocessorcollector]\u003dbigreactors:reprocessorcollector}": 1,
+    "bigreactors:Reference{ResourceKey[minecraft:item / bigreactors:reprocessorglass]\u003dbigreactors:reprocessorglass}": 16,
+    "bigreactors:Reference{ResourceKey[minecraft:item / bigreactors:reprocessoroutputport]\u003dbigreactors:reprocessoroutputport}": 1,
+    "bigreactors:Reference{ResourceKey[minecraft:item / bigreactors:reprocessorfluidinjector]\u003dbigreactors:reprocessorfluidinjector}": 1,
+    "bigreactors:Reference{ResourceKey[minecraft:item / bigreactors:reprocessorwasteinjector]\u003dbigreactors:reprocessorwasteinjector}": 1,
+    "bigreactors:Reference{ResourceKey[minecraft:item / bigreactors:reprocessorcasing]\u003dbigreactors:reprocessorcasing}": 36
+  }
+}

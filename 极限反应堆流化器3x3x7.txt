@@ -1,0 +1,12 @@
+{
+  "name": "",
+  "statePosArrayList": "{blockstatemap:[{Name:\"bigreactors:fluidizercasing\"},{Name:\"bigreactors:fluidizerglass\",Properties:{facings:\"none\"}},{Name:\"minecraft:air\"},{Name:\"bigreactors:fluidizersolidinjector\"},{Name:\"bigreactors:fluidizerpowerport\"},{Name:\"bigreactors:fluidizercontroller\"},{Name:\"bigreactors:fluidizeroutputport\"}],endpos:{X:0,Y:7,Z:0},startpos:{X:-2,Y:0,Z:-2},statelist:[I;0,0,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,0,0,0,2,2,0,0,0,3,2,4,1,2,1,1,2,1,1,2,1,1,2,1,0,0,0,2,2,2,0,0,0,0,5,0,0,6,0,0,1,0,0,1,0,0,1,0,0,0,2,2,2,2]}",
+  "requiredItems": {
+    "bigreactors:Reference{ResourceKey[minecraft:item / bigreactors:fluidizerglass]\u003dbigreactors:fluidizerglass}": 16,
+    "bigreactors:Reference{ResourceKey[minecraft:item / bigreactors:fluidizercasing]\u003dbigreactors:fluidizercasing}": 38,
+    "bigreactors:Reference{ResourceKey[minecraft:item / bigreactors:fluidizercontroller]\u003dbigreactors:fluidizercontroller}": 1,
+    "bigreactors:Reference{ResourceKey[minecraft:item / bigreactors:fluidizersolidinjector]\u003dbigreactors:fluidizersolidinjector}": 1,
+    "bigreactors:Reference{ResourceKey[minecraft:item / bigreactors:fluidizerpowerport]\u003dbigreactors:fluidizerpowerport}": 1,
+    "bigreactors:Reference{ResourceKey[minecraft:item / bigreactors:fluidizeroutputport]\u003dbigreactors:fluidizeroutputport}": 1
+  }
+}

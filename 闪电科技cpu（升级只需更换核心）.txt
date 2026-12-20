@@ -1,0 +1,17 @@
+{
+  "name": "",
+  "statePosArrayList": "{blockstatemap:[{Name:\"ae2lt:tianshu_supercomputer_casing\",Properties:{formed:\"false\"}},{Name:\"minecraft:air\"},{Name:\"ae2lt:tianshu_supercomputer_glass\",Properties:{formed:\"false\"}},{Name:\"ae2lt:phase_change_cooling_unit\",Properties:{formed:\"false\"}},{Name:\"ae2lt:parallel_supercomputing_unit\",Properties:{formed:\"false\"}},{Name:\"ae2lt:storage_supercomputing_unit\",Properties:{formed:\"false\"}},{Name:\"ae2lt:tianshu_amplifier_unit\",Properties:{formed:\"false\"}},{Name:\"ae2lt:tianshu_supercomputer_port\",Properties:{formed:\"false\"}},{Name:\"ae2lt:tianshu_quantum_main_core\",Properties:{formed:\"false\"}},{Name:\"ae2lt:closed_loop_seed_storage\",Properties:{formed:\"false\"}},{Name:\"ae2lt:closed_loop_pattern_storage\",Properties:{formed:\"false\"}},{Name:\"ae2lt:tianshu_supercomputer_controller\",Properties:{facing:\"north\",formed:\"false\",working:\"false\"}}],endpos:{X:0,Y:7,Z:0},startpos:{X:-6,Y:0,Z:-6},statelist:[I;0,0,0,0,0,0,0,0,1,1,1,1,1,0,0,1,1,1,1,1,0,0,1,1,1,1,1,0,0,1,1,1,1,1,0,0,1,1,1,1,1,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,0,0,0,0,0,0,0,1,2,2,2,2,2,1,1,2,2,2,2,2,1,1,2,2,2,2,2,1,1,2,2,2,2,2,1,1,2,2,2,2,2,1,0,0,0,0,0,0,0,1,1,1,1,1,1,1,0,0,3,3,3,0,0,1,2,2,2,2,2,1,1,2,4,5,4,2,1,1,2,5,6,5,2,1,1,2,6,6,6,2,1,1,2,2,2,2,2,1,0,0,3,3,3,0,0,1,1,1,1,1,1,1,0,0,3,7,3,0,0,1,2,2,2,2,2,1,1,2,5,5,5,2,1,1,2,6,8,6,2,1,1,2,6,6,6,2,1,1,2,2,2,2,2,1,0,0,3,9,3,0,0,1,1,1,1,1,1,1,0,0,3,3,3,0,0,1,2,2,2,2,2,1,1,2,4,5,4,2,1,1,2,6,6,6,2,1,1,2,6,6,6,2,1,1,2,2,2,2,2,1,0,0,3,10,3,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0,0,1,2,2,2,2,2,1,1,2,2,2,2,2,1,1,2,2,2,2,2,1,1,2,2,2,2,2,1,1,2,2,2,2,2,1,0,0,0,0,0,0,0,1,1,1,1,1,1,1,0,0,0,11,0,0,0,0,1,1,1,1,1,0,0,1,1,1,1,1,0,0,1,1,1,1,1,0,0,1,1,1,1,1,0,0,1,1,1,1,1,0,0,0,0,0,0,1,0,1,1,1,1,1,1,1]}",
+  "requiredItems": {
+    "ae2lt:Reference{ResourceKey[minecraft:item / ae2lt:closed_loop_seed_storage]\u003dae2lt:closed_loop_seed_storage}": 1,
+    "ae2lt:Reference{ResourceKey[minecraft:item / ae2lt:tianshu_supercomputer_casing]\u003dae2lt:tianshu_supercomputer_casing}": 99,
+    "ae2lt:Reference{ResourceKey[minecraft:item / ae2lt:tianshu_supercomputer_glass]\u003dae2lt:tianshu_supercomputer_glass}": 98,
+    "ae2lt:Reference{ResourceKey[minecraft:item / ae2lt:tianshu_supercomputer_port]\u003dae2lt:tianshu_supercomputer_port}": 1,
+    "ae2lt:Reference{ResourceKey[minecraft:item / ae2lt:phase_change_cooling_unit]\u003dae2lt:phase_change_cooling_unit}": 15,
+    "ae2lt:Reference{ResourceKey[minecraft:item / ae2lt:parallel_supercomputing_unit]\u003dae2lt:parallel_supercomputing_unit}": 4,
+    "ae2lt:Reference{ResourceKey[minecraft:item / ae2lt:tianshu_supercomputer_controller]\u003dae2lt:tianshu_supercomputer_controller}": 1,
+    "ae2lt:Reference{ResourceKey[minecraft:item / ae2lt:tianshu_quantum_main_core]\u003dae2lt:tianshu_quantum_main_core}": 1,
+    "ae2lt:Reference{ResourceKey[minecraft:item / ae2lt:closed_loop_pattern_storage]\u003dae2lt:closed_loop_pattern_storage}": 1,
+    "ae2lt:Reference{ResourceKey[minecraft:item / ae2lt:storage_supercomputing_unit]\u003dae2lt:storage_supercomputing_unit}": 7,
+    "ae2lt:Reference{ResourceKey[minecraft:item / ae2lt:tianshu_amplifier_unit]\u003dae2lt:tianshu_amplifier_unit}": 15
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "",
+  "statePosArrayList": "{blockstatemap:[{Name:\"minecraft:air\"},{Name:\"mekanismgenerators:fusion_reactor_frame\"},{Name:\"mekanismgenerators:reactor_glass\"},{Name:\"minecraft:cobblestone\"},{Name:\"mekanismgenerators:fusion_reactor_port\",Properties:{active:\"false\"}},{Name:\"mekanismgenerators:laser_focus_matrix\"},{Name:\"mekanismgenerators:fusion_reactor_controller\",Properties:{active:\"true\"}}],endpos:{X:4,Y:0,Z:4},startpos:{X:0,Y:-4,Z:0},statelist:[I;0,0,1,0,0,0,1,2,1,0,1,2,2,2,1,0,1,2,1,0,3,0,1,0,0,0,1,2,1,0,1,0,0,0,1,2,0,0,0,2,1,0,0,0,1,0,1,2,1,0,1,2,2,2,1,2,0,0,0,4,5,0,0,0,2,2,0,0,0,2,1,2,6,2,1,0,1,2,1,0,1,0,0,0,1,2,0,0,0,2,1,0,0,0,1,0,1,2,1,0,0,0,1,0,3,0,1,4,1,0,1,2,2,2,1,0,1,2,1,0,0,0,1,0,0]}",
+  "requiredItems": {
+    "mekanismgenerators:Reference{ResourceKey[minecraft:item / mekanismgenerators:reactor_glass]\u003dmekanismgenerators:reactor_glass}": 26,
+    "mekanismgenerators:Reference{ResourceKey[minecraft:item / mekanismgenerators:fusion_reactor_controller]\u003dmekanismgenerators:fusion_reactor_controller}": 1,
+    "mekanismgenerators:Reference{ResourceKey[minecraft:item / mekanismgenerators:fusion_reactor_port]\u003dmekanismgenerators:fusion_reactor_port}": 2,
+    "mekanismgenerators:Reference{ResourceKey[minecraft:item / mekanismgenerators:fusion_reactor_frame]\u003dmekanismgenerators:fusion_reactor_frame}": 36,
+    "mekanismgenerators:Reference{ResourceKey[minecraft:item / mekanismgenerators:laser_focus_matrix]\u003dmekanismgenerators:laser_focus_matrix}": 1,
+    "minecraft:Reference{ResourceKey[minecraft:item / minecraft:cobblestone]\u003dminecraft:cobblestone}": 2
+  }
+}

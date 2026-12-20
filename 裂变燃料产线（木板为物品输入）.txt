@@ -1,0 +1,19 @@
+{
+  "name": "",
+  "statePosArrayList": "{blockstatemap:[{Name:\"minecraft:air\"},{Name:\"mekanism:ultimate_universal_cable\",Properties:{fluid_logged:\"empty\"}},{Name:\"minecraft:cobblestone\"},{Name:\"mekanism:isotopic_centrifuge\",Properties:{active:\"true\",facing:\"east\",fluid_logged:\"empty\"}},{Name:\"mekanism:bounding_block\",Properties:{fluid_logged:\"empty\"}},{Name:\"mekanism:chemical_infuser\",Properties:{active:\"true\",facing:\"east\",fluid_logged:\"empty\"}},{Name:\"mekanism:chemical_oxidizer\",Properties:{active:\"true\",facing:\"east\",fluid_logged:\"empty\"}},{Name:\"mekanism:chemical_dissolution_chamber\",Properties:{active:\"false\",facing:\"east\",fluid_logged:\"empty\"}},{Name:\"mekanism:enrichment_chamber\",Properties:{active:\"true\",facing:\"east\"}},{Name:\"minecraft:oak_planks\"},{Name:\"cookingforblockheads:sink\",Properties:{facing:\"east\",flipped:\"false\"}},{Name:\"mekanism:rotary_condensentrator\",Properties:{active:\"true\",facing:\"east\",fluid_logged:\"empty\"}},{Name:\"mekanism:ultimate_mechanical_pipe\",Properties:{fluid_logged:\"empty\"}},{Name:\"mekanism:chemical_infuser\",Properties:{active:\"false\",facing:\"east\",fluid_logged:\"empty\"}},{Name:\"mekanism:electrolytic_separator\",Properties:{active:\"true\",facing:\"east\",fluid_logged:\"empty\"}},{Name:\"mekanism:chemical_oxidizer\",Properties:{active:\"false\",facing:\"east\",fluid_logged:\"empty\"}},{Name:\"fluxnetworks:flux_point\",Properties:{down:\"false\",east:\"false\",north:\"true\",south:\"false\",up:\"false\",waterlogged:\"false\",west:\"false\"}}],endpos:{X:0,Y:2,Z:6},startpos:{X:-3,Y:0,Z:0},statelist:[I;0,1,0,2,0,3,0,0,0,4,0,0,0,1,1,0,0,5,6,0,0,0,0,0,0,1,1,0,0,7,8,0,0,9,9,0,0,1,1,10,0,5,11,12,0,0,0,0,0,1,1,0,0,13,14,12,0,0,0,0,0,1,0,0,0,15,0,0,0,9,0,0,0,16,0,0,0,0,0,0,2,0,0,0]}",
+  "requiredItems": {
+    "fluxnetworks:Reference{ResourceKey[minecraft:item / fluxnetworks:flux_point]\u003dfluxnetworks:flux_point}": 1,
+    "mekanism:Reference{ResourceKey[minecraft:item / mekanism:chemical_infuser]\u003dmekanism:chemical_infuser}": 3,
+    "mekanism:Reference{ResourceKey[minecraft:item / mekanism:isotopic_centrifuge]\u003dmekanism:isotopic_centrifuge}": 1,
+    "mekanism:Reference{ResourceKey[minecraft:item / mekanism:electrolytic_separator]\u003dmekanism:electrolytic_separator}": 1,
+    "cookingforblockheads:Reference{ResourceKey[minecraft:item / cookingforblockheads:sink]\u003dcookingforblockheads:sink}": 1,
+    "mekanism:Reference{ResourceKey[minecraft:item / mekanism:rotary_condensentrator]\u003dmekanism:rotary_condensentrator}": 1,
+    "mekanism:Reference{ResourceKey[minecraft:item / mekanism:chemical_dissolution_chamber]\u003dmekanism:chemical_dissolution_chamber}": 1,
+    "mekanism:Reference{ResourceKey[minecraft:item / mekanism:ultimate_mechanical_pipe]\u003dmekanism:ultimate_mechanical_pipe}": 2,
+    "minecraft:Reference{ResourceKey[minecraft:item / minecraft:oak_planks]\u003dminecraft:oak_planks}": 3,
+    "minecraft:Reference{ResourceKey[minecraft:item / minecraft:cobblestone]\u003dminecraft:cobblestone}": 2,
+    "mekanism:Reference{ResourceKey[minecraft:item / mekanism:chemical_oxidizer]\u003dmekanism:chemical_oxidizer}": 2,
+    "mekanism:Reference{ResourceKey[minecraft:item / mekanism:ultimate_universal_cable]\u003dmekanism:ultimate_universal_cable}": 10,
+    "mekanism:Reference{ResourceKey[minecraft:item / mekanism:enrichment_chamber]\u003dmekanism:enrichment_chamber}": 1
+  }
+}

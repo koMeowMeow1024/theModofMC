@@ -1,0 +1,11 @@
+{
+  "name": "",
+  "statePosArrayList": "{blockstatemap:[{Name:\"minecraft:air\"},{Name:\"forbidden_arcanus:polished_darkstone\"},{Name:\"minecraft:cobblestone\"},{Name:\"forbidden_arcanus:gilded_chiseled_polished_darkstone\"},{Name:\"forbidden_arcanus:chiseled_arcane_polished_darkstone\"},{Name:\"minecraft:smithing_table\"}],endpos:{X:0,Y:0,Z:8},startpos:{X:-8,Y:-1,Z:0},statelist:[I;0,0,0,1,1,1,0,0,2,0,0,0,0,0,0,0,0,2,0,1,1,1,3,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,3,1,1,1,3,1,0,0,0,0,0,0,0,0,0,0,1,1,1,1,4,1,1,1,1,0,0,0,0,0,0,0,0,0,1,3,1,4,3,4,1,3,1,0,0,0,0,5,0,0,0,0,1,1,1,1,4,1,1,1,1,0,0,0,0,0,0,0,0,0,0,1,3,1,1,1,3,1,0,0,0,0,0,0,0,0,0,0,0,1,1,1,3,1,1,1,0,0,0,0,0,0,0,0,0,0,2,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0]}",
+  "requiredItems": {
+    "forbidden_arcanus:Reference{ResourceKey[minecraft:item / forbidden_arcanus:chiseled_arcane_polished_darkstone]\u003dforbidden_arcanus:chiseled_arcane_polished_darkstone}": 4,
+    "forbidden_arcanus:Reference{ResourceKey[minecraft:item / forbidden_arcanus:gilded_chiseled_polished_darkstone]\u003dforbidden_arcanus:gilded_chiseled_polished_darkstone}": 9,
+    "minecraft:Reference{ResourceKey[minecraft:item / minecraft:smithing_table]\u003dminecraft:smithing_table}": 1,
+    "minecraft:Reference{ResourceKey[minecraft:item / minecraft:cobblestone]\u003dminecraft:cobblestone}": 3,
+    "forbidden_arcanus:Reference{ResourceKey[minecraft:item / forbidden_arcanus:polished_darkstone]\u003dforbidden_arcanus:polished_darkstone}": 48
+  }
+}
